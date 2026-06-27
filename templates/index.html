@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Трекер настроения</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Трекер настроения</h1>
+        
+        <div id="chat" class="chat-box"></div>
+        
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Введите число 1-5...">
+            <button onclick="sendMessage()">Отправить</button>
+        </div>
+        
+        <div class="buttons">
+            <button onclick="showStats()" class="btn-stats">Статистика</button>
+            <button onclick="resetData()" class="btn-reset">Сброс</button>
+        </div>
+        
+        <div id="stats" class="stats-box"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

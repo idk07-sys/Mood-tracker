@@ -1,0 +1,131 @@
+/* Основные стили */
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Стили чата */
+.chat-box {
+    border: 2px solid #4CAF50;
+    padding: 15px;
+    height: 300px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+    background: #f9f9f9;
+    border-radius: 5px;
+}
+
+.message {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.bot {
+    background: #e3f2fd;
+    border-left: 3px solid #2196F3;
+}
+
+.user {
+    background: #4CAF50;
+    color: white;
+    text-align: right;
+    border-right: 3px solid #388E3C;
+}
+
+/* Поле ввода */
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* Кнопки */
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.btn-stats {
+    background: #2196F3;
+    color: white;
+}
+
+.btn-reset {
+    background: #f44336;
+    color: white;
+}
+
+/* Статистика */
+.stats-box {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.stat-item {
+    margin: 8px 0;
+    padding: 5px;
+    background: white;
+    border-radius: 3px;
+}
+
+.mood-bar {
+    height: 20px;
+    background: #e0e0e0;
+    border-radius: 10px;
+    margin: 5px 0;
+    overflow: hidden;
+}
+
+.mood-fill {
+    height: 100%;
+    background: #4CAF50;
+    border-radius: 10px;
+}
+
+.recommendation {
+    background: #e8f5e8;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border-left: 3px solid #4CAF50;
+}
